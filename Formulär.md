@@ -1,0 +1,1 @@
+Genom att använda dig av index.php med formulären kan du skapa en faktura genom API systemet.
